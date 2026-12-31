@@ -1,0 +1,36 @@
+{
+  "name": "vial-dilution-bench",
+  "version": "1.0.0",
+  "description": "Laboratory stock concentration, molarity, serial dilution, and aliquot volume calculator for lyophilized vials.",
+  "main": "index.js",
+  "bin": {
+    "vial-dilution-bench": "cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "laboratory",
+    "dilution",
+    "molarity",
+    "concentration",
+    "chemistry",
+    "vial"
+  ],
+  "author": "Peptides Costa Rica",
+  "license": "MIT",
+  "homepage": "https://peptidescostarica.net/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nbkdevs/serial-dilution-aliquot-bench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nbkdevs/serial-dilution-aliquot-bench/issues"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ]
+}

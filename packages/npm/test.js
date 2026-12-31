@@ -1,0 +1,13 @@
+'use strict';
+const assert = require('assert');
+const { stockConcentration, requiredSolventMl, serialDilution, planAliquots } = require('./index');
+const s = stockConcentration(10, 2, 1419.5);
+assert.strictEqual(s.mgPerMl, 5);
+assert.strictEqual(s.ugPerMl, 5000);
+assert.ok(s.millimolar > 3.5 && s.millimolar < 3.6);
+assert.strictEqual(requiredSolventMl(10, 2.5), 4);
+const sd = serialDilution(5, 10, 3, 1000);
+assert.strictEqual(sd.length, 3);
+assert.strictEqual(sd[2].concentrationMgPerMl, 0.005);
+assert.strictEqual(planAliquots(5, 2, 200, 50).count, 9);
+console.log('npm tests passed');

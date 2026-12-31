@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vial-dilution-bench"
+version = "1.0.0"
+description = "Laboratory stock concentration, molarity, serial dilution, and aliquot planner for lyophilized research vials."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Peptides Costa Rica"}]
+keywords = ["laboratory", "dilution", "molarity", "concentration", "chemistry"]
+
+[project.urls]
+Homepage = "https://peptidescostarica.net/"
+Repository = "https://github.com/nbkdevs/serial-dilution-aliquot-bench"
+
+[project.scripts]
+vial-dilution-bench = "vial_dilution_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

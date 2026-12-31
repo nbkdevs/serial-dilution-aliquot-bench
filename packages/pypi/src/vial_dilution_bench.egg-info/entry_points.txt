@@ -1,0 +1,2 @@
+[console_scripts]
+vial-dilution-bench = vial_dilution_bench.cli:main
